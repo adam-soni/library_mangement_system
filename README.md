@@ -144,3 +144,4 @@ library_management_system/
 
 **Q5: What is `ttk` and how does it differ from standard Tkinter widgets?**
 > *Answer:* `ttk` (Themed Tkinter) provides modern widgets like `Treeview`, `Combobox`, and styled progress bars with separation of widget behavior from appearance, allowing a clean and professional desktop interface.
+# library_mangement_system_python
